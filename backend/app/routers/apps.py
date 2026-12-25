@@ -212,6 +212,7 @@ def refresh_one_app(app_id: int, db: Session = Depends(get_db)) -> dict:
 
 
 @router.patch("/{app_id}")
+@router.post("/{app_id}/enabled", include_in_schema=False)
 def patch_app(app_id: int, body: AppPatch, db: Session = Depends(get_db)) -> dict:
     app = db.get(App, app_id)
     if app is None:
