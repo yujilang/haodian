@@ -1,0 +1,20 @@
+{
+  "name": "薅点 · 今日羊毛计划",
+  "short_name": "薅点",
+  "description": "每天告诉你该薅哪几件：今日计划、活动库、打卡账本",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F4F6",
+  "theme_color": "#15171C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Python
+backend/.venv/
+backend/.env
+backend/server.log
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local

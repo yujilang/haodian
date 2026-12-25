@@ -1,0 +1,163 @@
+{
+  "app": "alipay",
+  "name": "支付宝",
+  "updated_at": "2026-12-25",
+  "source_note": "从支付宝官方微博、活动规则页与公开报道整理的精选活动源；刷新时重新入库，过期自动下架",
+  "activities": [
+    {
+      "app": "alipay",
+      "title": "疯狂碰友节 · 每日合成美食",
+      "category": "cash",
+      "cadence": "daily",
+      "summary": "上支付宝搜「疯狂碰友节」，每天集齐食材并合成当日指定美食，立得支付红包，还有随机膨胀机会。",
+      "steps": [
+        "打开支付宝，搜索「疯狂碰友节」进入会场",
+        "当天集齐食材，合成指定美食",
+        "领取支付红包，有机会随机膨胀"
+      ],
+      "reward_desc": "至高 ¥6.6 支付红包",
+      "reward_min": 0.1,
+      "reward_max": 6.6,
+      "est_minutes": 1,
+      "start_at": "2026-12-14",
+      "end_at": "2026-12-27",
+      "source_name": "支付宝官方微博（新浪新闻转载）",
+      "source_url": "https://3g.sina.com.cn/news/detail/5377173938770754.html",
+      "published_at": "2026-12-17 18:00:00"
+    },
+    {
+      "app": "alipay",
+      "title": "疯狂碰友节 · 周六兑好礼",
+      "category": "cash",
+      "cadence": "once",
+      "summary": "12/26 周六兑好礼：至高 10 元碰一下支付红包、1 分钱古茗柠檬水、华为蓝牙耳机等，还有机会抽 iPhone 18 Pro、梁咏琪演唱会观演权。",
+      "steps": [
+        "支付宝搜「疯狂碰友节」进入会场",
+        "周六当天用攒下的好礼次数兑换",
+        "实物和大奖数量有限，先到先得"
+      ],
+      "reward_desc": "至高 ¥10 碰一下红包 + 实物好礼",
+      "reward_min": 0,
+      "reward_max": 10,
+      "is_capped": true,
+      "est_minutes": 2,
+      "start_at": "2026-12-26",
+      "end_at": "2026-12-26",
+      "source_name": "支付宝官方微博（新浪新闻转载）",
+      "source_url": "https://3g.sina.com.cn/news/detail/5377173938770754.html",
+      "published_at": "2026-12-17 18:00:00"
+    },
+    {
+      "app": "alipay",
+      "title": "红包码 · 扫红包码领红包",
+      "category": "cash",
+      "cadence": "daily",
+      "summary": "打开支付宝扫红包码，天天都能领红包；12/21、22、25、26 日红包更大。分享给好友一起领，还能额外赚现金红包。",
+      "steps": [
+        "打开支付宝「扫一扫」，扫商家或好友的红包码",
+        "领取红包，付款时自动抵扣",
+        "把红包码分享给好友，他领了你还能拿额外现金"
+      ],
+      "reward_desc": "现金红包（金额随机，25 / 26 日更大）",
+      "reward_min": 0,
+      "reward_max": 0,
+      "est_minutes": 1,
+      "start_at": "2026-12-21",
+      "end_at": "2026-12-31",
+      "source_name": "支付宝官方微博",
+      "source_url": "https://m.weibo.cn/u/1891502860",
+      "published_at": "2026-12-24 18:11:00"
+    },
+    {
+      "app": "alipay",
+      "title": "暖冬碰一下 · 支付立减 + 抽免单",
+      "category": "discount",
+      "cadence": "daily",
+      "summary": "用支付宝碰一下支付，享最高立减 5 元；支付后还有机会抽百万份免单或支付红包，单笔免单至高 188 元。",
+      "steps": [
+        "确认手机 NFC 已打开",
+        "到店付款时用支付宝「碰一下」支付",
+        "支付后查看是否抽中免单或支付红包"
+      ],
+      "reward_desc": "最高立减 ¥5 + 抽免单",
+      "reward_min": 0,
+      "reward_max": 5,
+      "est_minutes": 1,
+      "requires_nfc": true,
+      "start_at": "2026-12-23",
+      "end_at": "2026-12-26",
+      "source_name": "支付宝官方微博",
+      "source_url": "https://m.weibo.cn/u/1891502860",
+      "published_at": "2026-12-23 10:00:00"
+    },
+    {
+      "app": "alipay",
+      "title": "神券 · 天天抢美食券",
+      "category": "coupon",
+      "cadence": "daily",
+      "summary": "支付宝搜「神券」，天天抢至高 100 元美食优惠券。券要下单才能用，别为了用券凑单。",
+      "steps": [
+        "支付宝搜索「神券」进入会场",
+        "每天定点抢券",
+        "券到账后在有效期内下单使用"
+      ],
+      "reward_desc": "至高 ¥100 美食券",
+      "reward_min": 0,
+      "reward_max": 0,
+      "est_minutes": 2,
+      "requires_spend": true,
+      "start_at": "2026-12-14",
+      "end_at": "2027-01-03",
+      "source_name": "支付宝官方微博",
+      "source_url": "https://m.weibo.cn/u/1891502860",
+      "published_at": "2026-12-14 17:30:00"
+    },
+    {
+      "app": "alipay",
+      "title": "商场岁末礼 · 碰一下入会双倍积分",
+      "category": "cash",
+      "cadence": "daily",
+      "summary": "在商场用支付宝碰一下支付并顺手入会：攒双倍积分，还能领最高 88 元会员红包；超多大牌日用品最高 1 元抱走。",
+      "steps": [
+        "到参与活动的商场门店",
+        "用支付宝「碰一下」支付",
+        "按页面提示入会，领会员红包与双倍积分"
+      ],
+      "reward_desc": "最高 ¥88 会员红包 + 双倍积分",
+      "reward_min": 0,
+      "reward_max": 88,
+      "is_capped": true,
+      "est_minutes": 3,
+      "requires_nfc": true,
+      "requires_signup": true,
+      "region": "参与活动的商场门店",
+      "start_at": "2026-12-23",
+      "end_at": "2026-12-27",
+      "source_name": "支付宝官方微博",
+      "source_url": "https://m.weibo.cn/u/1891502860",
+      "published_at": "2026-12-25 16:00:00"
+    },
+    {
+      "app": "alipay",
+      "title": "AI 福利社 · 免费体验 + 每天三场抢购",
+      "category": "coupon",
+      "cadence": "daily",
+      "summary": "上支付宝搜「AI福利社」，HappyWan、千问、Kimi、智谱等 AI 产品送福利：免费体验、首购优惠、限时抢购，每天还有三场限时抢购。",
+      "steps": [
+        "支付宝搜索「AI福利社」",
+        "领取免费体验与优惠",
+        "每天 3 场限时抢购，按需再买首购优惠"
+      ],
+      "reward_desc": "免费体验 + 首购优惠",
+      "reward_min": 0,
+      "reward_max": 0,
+      "est_minutes": 2,
+      "requires_spend": true,
+      "start_at": "2026-12-25",
+      "end_at": "2026-12-28",
+      "source_name": "支付宝官方微博",
+      "source_url": "https://m.weibo.cn/u/1891502860",
+      "published_at": "2026-12-25 15:30:00"
+    }
+  ]
+}
